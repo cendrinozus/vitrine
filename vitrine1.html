@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kofi Douhadji — Éducation & Coaching Financier</title>
-<meta name="description" content="Bon salaire, base fragile, avenir financier incertain ? Je t'apprends à bâtir de vrais actifs — éducation financière pour la communauté francophone d'Amérique du Nord.">
+<meta name="description" content="Tu travailles dur en Amérique du Nord. Apprends à organiser ton argent, portion par portion, et à bâtir de vrais actifs — éducation financière en français, par Kofi Douhadji, fondateur de Flying Wings LLC.">
 <link rel="icon" href="img/flying wings.PNG" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,14 +12,14 @@
 <style>
 :root{
   --bg:#ffffff;
-  --bg2:#f7f4ed;
-  --ink:#111517;
+  --bg2:#edf3f9;
+  --ink:#0a2138;
   --muted:#4a5257;
-  --gold:#a8762e;
-  --gold-dim:#8a5f22;
-  --gold-light:#fbf7f0;
-  --line:#e8e4da;
-  --accent:#a8762e;
+  --gold:#4598d1;
+  --gold-dim:#1f6fa8;
+  --gold-light:#f0f7fc;
+  --line:#d7e5f0;
+  --accent:#4598d1;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -54,7 +54,7 @@ h1.title em{font-style:italic;color:var(--gold);font-weight:500}
 .lead{font-size:clamp(1.1rem,2.2vw,1.35rem);color:var(--muted);max-width:52ch;margin-bottom:44px;line-height:1.65}
 .cta-row{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:18px 34px;border-radius:6px;font-size:.95rem;transition:all .3s ease;border:1px solid var(--ink);box-shadow:0 4px 14px rgba(17,21,23,0.08)}
-.btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 20px rgba(168,118,46,0.15)}
+.btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 20px rgba(69,152,209,0.18)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);box-shadow:none}
 .btn.ghost:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
 .btn .arr{transition:transform .3s}
@@ -93,18 +93,18 @@ section{padding:140px 0;position:relative;background:var(--bg)}
 .trust-tagline em{font-style:italic;color:var(--gold)}
 .trust-body p{color:#c9cdcf;font-size:1.05rem;line-height:1.75;margin-bottom:20px}
 .trust-body strong{color:#fff}
-.mission-line{margin-top:36px;padding-top:32px;border-top:1px solid #2b3338;color:var(--gold);font-family:'Fraunces',serif;font-size:1.15rem;font-style:italic;font-weight:500;line-height:1.5}
+.mission-line{margin-top:36px;padding-top:32px;border-top:1px solid #1d3a54;color:var(--gold);font-family:'Fraunces',serif;font-size:1.15rem;font-style:italic;font-weight:500;line-height:1.5}
 .cred-stack{display:flex;flex-direction:column;gap:20px}
-.cred-card{border:1px solid #2b3338;border-radius:12px;padding:24px 28px;background:rgba(255,255,255,.04);transition:border-color .3s}
+.cred-card{border:1px solid #1d3a54;border-radius:12px;padding:24px 28px;background:rgba(255,255,255,.04);transition:border-color .3s}
 .cred-card:hover{border-color:var(--gold)}
 .cred-card .cred-t{font-family:'Fraunces',serif;font-weight:600;font-size:1rem;color:#fff;margin-bottom:6px;display:block}
 .cred-card .cred-d{color:#848b8e;font-size:.88rem;font-weight:500}
 
 /* OFFER */
-.offer-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 @media(max-width:760px){.offer-grid{grid-template-columns:1fr;gap:28px}}
 .card{border:1px solid var(--line);border-radius:14px;padding:48px 42px;background:#fff;transition:all .4s cubic-bezier(0.16, 1, 0.3, 1);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 20px rgba(17,21,23,0.01)}
-.card:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 20px 38px rgba(168,118,46,0.05)}
+.card:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 20px 38px rgba(69,152,209,0.06)}
 .card.featured{border:1px solid var(--gold);background:linear-gradient(180deg, var(--gold-light) 0%, #fff 100%)}
 .card.featured::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--gold)}
 .card .card-top{margin-bottom:32px}
@@ -120,13 +120,13 @@ section{padding:140px 0;position:relative;background:var(--bg)}
 .press-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 @media(max-width:820px){.press-grid{grid-template-columns:repeat(2,1fr)}}
 .press-item{border:1px solid var(--line);border-radius:10px;padding:28px 24px;text-decoration:none;display:block;transition:all .3s ease;background:#fff;box-shadow:0 2px 12px rgba(17,21,23,0.01)}
-.press-item:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 24px rgba(17,21,23,0.04)}
+.press-item:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 24px rgba(10,33,56,0.05)}
 .press-item .src{font-family:'Space Mono',monospace;color:var(--gold);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
 .press-item .ttl{color:var(--ink);margin-top:14px;font-size:.98rem;font-weight:600;line-height:1.35}
 
 /* BOOK */
 #book{text-align:center;position:relative;overflow:hidden;background:#fff;padding-top:40px;padding-bottom:40px}
-.book-mark{width:70px;height:70px;border-radius:18px;margin:0 auto 32px;display:block;box-shadow:0 10px 24px rgba(168,118,46,0.12)}
+.book-mark{width:70px;height:70px;border-radius:18px;margin:0 auto 32px;display:block;box-shadow:0 10px 24px rgba(69,152,209,0.12)}
 .book-inner{position:relative;z-index:2;max-width:46ch;margin:0 auto}
 #book h2{font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:24px;color:var(--ink)}
 #book h2 em{font-style:italic;color:var(--gold);font-weight:500}
@@ -154,7 +154,7 @@ footer .brand{color:#fff}
 .foot-links a{color:#c9cdcf;text-decoration:none;font-size:.9rem;font-weight:500;transition:.25s}
 .foot-links a:hover{color:var(--gold)}
 .copy{color:#848b8e;font-size:.85rem}
-.disclaimer-box{width:100%;border-top:1px solid #2b3338;padding-top:32px;margin-top:12px}
+.disclaimer-box{width:100%;border-top:1px solid #1d3a54;padding-top:32px;margin-top:12px}
 .disclaimer-text{color:#767e82;font-size:.78rem;line-height:1.6;max-width:110ch;font-family:'Archivo',sans-serif}
 .skip{position:absolute;left:-999px;top:10px;z-index:2000;background:var(--ink);color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:600}
 .skip:focus{left:14px}
@@ -181,23 +181,23 @@ footer .brand{color:#fff}
 
 <header id="main">
   <div class="wrap hero-inner">
-    <div class="eyebrow mono" data-fr="Éducation & Coaching Financier" data-en="Financial Education & Coaching">Éducation & Coaching Financier</div>
+    <div class="eyebrow mono" data-fr="Éducation & Coaching Financier — Flying Wings LLC" data-en="Financial Education & Coaching — Flying Wings LLC">Éducation & Coaching Financier — Flying Wings LLC</div>
     <h1 class="title"
-      data-fr="Bon salaire. Base fragile. Avenir financier incertain ? <em class='hero-em'>Voici comment on change ça.</em>"
-      data-en="Good income. Fragile foundation. Uncertain financial future? <em class='hero-em'>Here's how we change that.</em>">
-      Bon salaire. Base fragile. Avenir financier incertain ?<em class="hero-em">Voici comment on change ça.</em>
+      data-fr="Bâtis la fondation. <em class='hero-em'>Bâtis la vie que tu veux.</em>"
+      data-en="Build the foundation. <em class='hero-em'>Build the life you want.</em>">
+      Bâtis la fondation. <em class="hero-em">Bâtis la vie que tu veux.</em>
     </h1>
     <p class="lead"
-      data-fr="Tu travailles dur. Mais le système financier nord-américain reste complexe et opaque — et tes vrais actifs ne se bâtissent pas. Tu as l'ambition. Flying Wings t'apporte la clarté structurelle et les stratégies pour transformer tes revenus en patrimoine durable — étape par étape, dans ta langue : le Français."
-      data-en="You work hard. But the North American financial system stays complex and opaque — and your real assets are not building. You have the ambition. Flying Wings brings you the structural clarity and strategies to turn your income into lasting wealth — step by step, in your language: French.">
-      Tu travailles dur. Mais le système financier nord-américain reste complexe et opaque — et tes vrais actifs ne se bâtissent pas. Tu as l'ambition. Flying Wings t'apporte la clarté structurelle et les stratégies pour transformer tes revenus en patrimoine durable — étape par étape, dans ta langue : le Français.
+      data-fr="Imagine ton argent organisé, portion par portion. Un fonds de paix du cœur qui te laisse dormir tranquille. Tes premiers investissements qui travaillent pendant que tu avances dans ta carrière. C'est cette destination que nous construisons ensemble, étape par étape, en français, avec un système clair et la discipline pour le suivre."
+      data-en="Picture your money organized, portion by portion. A peace fund that lets you sleep at night. Your first investments working while you move forward in your career. That is the destination we build together, step by step, in French, with a clear system and the discipline to follow it.">
+      Imagine ton argent organisé, portion par portion. Un fonds de paix du cœur qui te laisse dormir tranquille. Tes premiers investissements qui travaillent pendant que tu avances dans ta carrière. C'est cette destination que nous construisons ensemble, étape par étape, en français, avec un système clair et la discipline pour le suivre.
     </p>
     <div class="cta-row">
-      <a href="https://calendly.com/flying-wings/coaching-prive-1-1?month=2026-06" target="_blank" rel="noopener" class="btn"
-        data-fr="Inscris-toi au programme" data-en="Register for the program">
-        Inscris-toi au programme <span class="arr">→</span>
+      <a href="#offer" class="btn"
+        data-fr="Commence par la première étape" data-en="Start with the first step">
+        Commence par la première étape <span class="arr">→</span>
       </a>
-      <a href="#offer" class="btn ghost" data-fr="Explore nos solutions" data-en="Explore our solutions">Explore nos solutions</a>
+      <a href="https://calendly.com/flying-wings/consultation" target="_blank" rel="noopener" class="btn ghost" data-fr="Réserve un appel découverte" data-en="Book a discovery call">Réserve un appel découverte</a>
     </div>
   </div>
 </header>
@@ -210,13 +210,21 @@ footer .brand{color:#fff}
         <span class="mono" data-fr="Le parcours de Kofi" data-en="Kofi's story">Le parcours de Kofi</span>
         <h2 data-fr="Ce chemin, je l'ai vécu." data-en="I've lived this journey.">Ce chemin, je l'ai vécu.</h2>
       </div>
-      <p data-fr="Mon parcours, similaire au tien, n'est pas fait de ligne droite. Il est fait de transitions réelles et de barrières que j'ai appris à franchir. Né au Togo dans une famille modeste, j'ai d'abord bâti une entreprise en génie civil et créé des emplois pendant 8 ans avant de tout quitter pour recommencer à zéro aux États-Unis. J'ai traversé le choc des systèmes, l'incertitude culturelle, et la complexité brute des structures nord-américaines."
-        data-en="My journey, similar to yours, is not a straight line. It is made of real transitions and barriers I learned to break through. Born in Togo into a modest family, I first built a civil engineering firm and created jobs for 8 years before leaving everything behind to start over from zero in the United States. I faced the system shock, the cultural uncertainty, and the raw complexity of North American structures.">
-        Mon parcours, similaire au tien, n'est pas fait de ligne droite. Il est fait de transitions réelles et de barrières que j'ai appris à franchir. Né au Togo dans une famille modeste, j'ai d'abord bâti une entreprise en génie civil et créé des emplois pendant 8 ans avant de tout quitter pour recommencer à zéro aux États-Unis. J'ai traversé le choc des systèmes, l'incertitude culturelle, et la complexité brute des structures nord-américaines.
+      <p data-fr="Mon parcours, similaire au tien, n'est pas fait de ligne droite. Il est fait de transitions réelles et de barrières que j'ai appris à franchir. Né au Togo dans une famille modeste, j'ai d'abord bâti une entreprise en génie civil et créé des emplois pendant 8 ans avant de tout quitter pour recommencer à zéro aux États-Unis, à 30 ans. J'ai traversé le choc des systèmes, l'incertitude culturelle, et la complexité brute des structures nord-américaines."
+        data-en="My journey, similar to yours, is not a straight line. It is made of real transitions and barriers I learned to break through. Born in Togo into a modest family, I first built a civil engineering firm and created jobs for 8 years before leaving everything behind to start over from zero in the United States, at 30. I faced the system shock, the cultural uncertainty, and the raw complexity of North American structures.">
+        Mon parcours, similaire au tien, n'est pas fait de ligne droite. Il est fait de transitions réelles et de barrières que j'ai appris à franchir. Né au Togo dans une famille modeste, j'ai d'abord bâti une entreprise en génie civil et créé des emplois pendant 8 ans avant de tout quitter pour recommencer à zéro aux États-Unis, à 30 ans. J'ai traversé le choc des systèmes, l'incertitude culturelle, et la complexité brute des structures nord-américaines.
       </p>
-      <p data-fr="Pour décoder ce nouveau monde de l'intérieur, j'ai rejoint l'US Air Force comme simple Airman, naviguant dans les rouages d'une culture nouvelle tout en reprenant mes études universitaires, avec une famille à charge. Je sais exactement ce que signifie devoir rebâtir ses fondations."
-        data-en="To decode this new world from the inside out, I joined the US Air Force as a simple Airman, navigating the inner workings of a new culture while pursuing my university studies with a family to support. I know exactly what it means to have to rebuild your foundations.">
-        Pour décoder ce nouveau monde de l'intérieur, j'ai rejoint l'US Air Force comme simple Airman, naviguant dans les rouages d'une culture nouvelle tout en reprenant mes études universitaires, avec une famille à charge. Je sais exactement ce que signifie devoir rebâtir ses fondations.
+      <p data-fr="Pour décoder ce nouveau monde de l'intérieur, j'ai rejoint l'US Air Force comme simple Airman, puis je suis monté jusqu'au grade de capitaine, en une dizaine d'années de service actif, tout en reprenant mes études universitaires, avec une famille à charge. Lors de mon déploiement à la base d'Al Udeid, au Qatar, j'ai reçu l'Air and Space Achievement Medal. Comme instructeur en résilience, j'ai formé plus de 800 recruteurs de l'US Air Force, et j'ai ensuite prononcé un discours principal à Las Vegas sur le carburant de la résilience. Je sais exactement ce que signifie devoir rebâtir ses fondations."
+        data-en="To decode this new world from the inside out, I joined the US Air Force as a simple Airman, then rose to the rank of Captain over about ten years of active duty, while pursuing my university studies with a family to support. During my deployment to Al Udeid Air Base in Qatar, I received the Air and Space Achievement Medal. As a resilience instructor, I trained more than 800 US Air Force recruiters, and I later delivered a keynote in Las Vegas on the fuel behind resilience. I know exactly what it means to have to rebuild your foundations.">
+        Pour décoder ce nouveau monde de l'intérieur, j'ai rejoint l'US Air Force comme simple Airman, puis je suis monté jusqu'au grade de capitaine, en une dizaine d'années de service actif, tout en reprenant mes études universitaires, avec une famille à charge. Lors de mon déploiement à la base d'Al Udeid, au Qatar, j'ai reçu l'Air and Space Achievement Medal. Comme instructeur en résilience, j'ai formé plus de 800 recruteurs de l'US Air Force, et j'ai ensuite prononcé un discours principal à Las Vegas sur le carburant de la résilience. Je sais exactement ce que signifie devoir rebâtir ses fondations.
+      </p>
+      <p data-fr="Après l'uniforme, j'ai fait un choix délibéré : m'installer à Anacortes, sur l'île Fidalgo dans l'État de Washington, pour bâtir mon entreprise, élever ma famille et poursuivre mon écriture. Cette entreprise, c'est Flying Wings LLC. Coach exécutif, titulaire d'un master en coaching exécutif, j'accompagne depuis 2021. À travers mes livres et mon coaching, j'ai aidé plus de 5 000 personnes au cours des 18 derniers mois à comprendre le système financier américain, à organiser leur argent avec intention et à commencer à investir avec un plan clair. Ma méthode repose sur un cadre que j'enseigne : les 6 portions, une façon pratique de donner un travail à chaque dollar, des dépenses de vie et du fonds de paix du cœur jusqu'à l'investissement et au don."
+        data-en="After the uniform, I made a deliberate choice: settle in Anacortes, on Fidalgo Island in Washington, to build my company, raise my family, and continue my writing. That company is Flying Wings LLC. An executive coach holding a master's degree in executive coaching, I have coached since 2021. Through my books and coaching, I have helped more than 5,000 people over the last 18 months understand the American financial system, organize their money with intention, and start investing with a clear plan. My method rests on a framework I teach: the 6 portions, a practical way to give every dollar a job, from living expenses and the peace fund to investing and giving.">
+        Après l'uniforme, j'ai fait un choix délibéré : m'installer à Anacortes, sur l'île Fidalgo dans l'État de Washington, pour bâtir mon entreprise, élever ma famille et poursuivre mon écriture. Cette entreprise, c'est Flying Wings LLC. Coach exécutif, titulaire d'un master en coaching exécutif, j'accompagne depuis 2021. À travers mes livres et mon coaching, j'ai aidé plus de 5 000 personnes au cours des 18 derniers mois à comprendre le système financier américain, à organiser leur argent avec intention et à commencer à investir avec un plan clair. Ma méthode repose sur un cadre que j'enseigne : les 6 portions, une façon pratique de donner un travail à chaque dollar, des dépenses de vie et du fonds de paix du cœur jusqu'à l'investissement et au don.
+      </p>
+      <p data-fr="Auteur deux fois best-seller, j'ai publié Unbroken Optimist, Mes Premiers Pas en Bourse, Roots and Fruits, Tiny Sparks et Le Manuel de l'Immigrant Millionaire. Mon prochain livre est en cours d'écriture, ici même sur l'île Fidalgo."
+        data-en="A two-time bestselling author, I have published Unbroken Optimist, Mes Premiers Pas en Bourse, Roots and Fruits, Tiny Sparks, and Le Manuel de l'Immigrant Millionaire. My next book is in progress, written right here on Fidalgo Island.">
+        Auteur deux fois best-seller, j'ai publié Unbroken Optimist, Mes Premiers Pas en Bourse, Roots and Fruits, Tiny Sparks et Le Manuel de l'Immigrant Millionaire. Mon prochain livre est en cours d'écriture, ici même sur l'île Fidalgo.
       </p>
       <p data-fr="L'indépendance financière n'est pas qu'une question de chiffres — c'est une question de systèmes et de mindset. Je t'aide à transformer les deux."
         data-en="Financial independence isn't only about numbers — it's about systems and mindset. I help you transform both.">
@@ -245,15 +253,15 @@ footer .brand{color:#fff}
         </h2>
         <p style="color:var(--gold);font-family:'Fraunces',serif;font-style:italic;font-size:clamp(1rem,2vw,1.2rem);font-weight:500;line-height:1.5;margin-top:16px;max-width:52ch"
           data-fr="La rigueur du commandement. La science du coaching. Et une seule raison pour avoir quitté le service militaire : ta liberté financière."
-          data-en="Command discipline. Elite coaching. And one single reason for leaving military service: your financial freedom.">
+          data-en="Command discipline. The science of coaching. And one single reason for leaving military service: your financial freedom.">
           La rigueur du commandement. La science du coaching. Et une seule raison pour avoir quitté le service militaire : ta liberté financière.
         </p>
 
       </div>
       <div class="cred-stack">
         <div class="cred-card">
-          <span class="cred-t" data-fr="Capitaine — US Air Force (Vétéran)" data-en="Captain — US Air Force (Veteran)">Capitaine — US Air Force (Vétéran)</span>
-          <span class="cred-d" data-fr="Discipline stratégique et exécution au plus haut niveau" data-en="Strategic discipline and execution at the highest level">Discipline stratégique et exécution au plus haut niveau</span>
+          <span class="cred-t" data-fr="Ancien capitaine — US Air Force" data-en="Former Captain — US Air Force">Ancien capitaine — US Air Force</span>
+          <span class="cred-d" data-fr="Une dizaine d'années de service actif, d'Airman à capitaine. Déploiement à Al Udeid, au Qatar : Air and Space Achievement Medal. Instructeur en résilience : plus de 800 recruteurs formés." data-en="About ten years of active duty, from Airman to Captain. Deployment to Al Udeid, Qatar: Air and Space Achievement Medal. Resilience instructor: more than 800 recruiters trained.">Une dizaine d'années de service actif, d'Airman à capitaine. Déploiement à Al Udeid, au Qatar : Air and Space Achievement Medal. Instructeur en résilience : plus de 800 recruteurs formés.</span>
         </div>
         <div class="cred-card">
           <span class="cred-t" data-fr="M.S. Executive Coaching" data-en="M.S. Executive Coaching">M.S. Executive Coaching</span>
@@ -261,7 +269,7 @@ footer .brand{color:#fff}
         </div>
         <div class="cred-card">
           <span class="cred-t"><span data-fr="Auteur — " data-en="Author — ">Auteur — </span><a href="https://amzn.to/4aiWFG6" target="_blank" rel="noopener" class="book-link"><span data-fr="« Mes Premiers Pas en Bourse »" data-en="&ldquo;Mes Premiers Pas en Bourse&rdquo;">« Mes Premiers Pas en Bourse »</span></a></span>
-          <span class="cred-d" data-fr="Le premier guide pédagogique en français conçu pour les immigrants qui naviguent les marchés boursiers nord-américains." data-en="The first educational workbook in French specifically designed for immigrants navigating the North American stock market.">Le premier guide pédagogique en français conçu pour les immigrants qui naviguent les marchés boursiers nord-américains.</span>
+          <span class="cred-d" data-fr="Auteur deux fois best-seller : Unbroken Optimist, Mes Premiers Pas en Bourse, Roots and Fruits, Tiny Sparks et Le Manuel de l'Immigrant Millionaire. Plus de 5 000 personnes aidées par ses livres et son coaching au cours des 18 derniers mois." data-en="Two-time bestselling author: Unbroken Optimist, Mes Premiers Pas en Bourse, Roots and Fruits, Tiny Sparks, and Le Manuel de l'Immigrant Millionaire. More than 5,000 people helped through his books and coaching over the last 18 months.">Auteur deux fois best-seller : Unbroken Optimist, Mes Premiers Pas en Bourse, Roots and Fruits, Tiny Sparks et Le Manuel de l'Immigrant Millionaire. Plus de 5 000 personnes aidées par ses livres et son coaching au cours des 18 derniers mois.</span>
         </div>
         <div class="cred-card" style="padding:24px 28px">
           <span style="display:block;margin-bottom:20px;font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:#848b8e"
@@ -269,22 +277,22 @@ footer .brand{color:#fff}
           <div style="display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px">
             <a href="https://news.bellevue.edu/bu-alum-douhadji-turns-hardship-into-opportunity-through-determination-education/" target="_blank" rel="noopener" title="La formation — Bellevue University"
                style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,0.06);border-radius:10px;padding:14px 8px;transition:background .25s;text-decoration:none"
-               onmouseover="this.style.background='rgba(168,118,46,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+               onmouseover="this.style.background='rgba(69,152,209,0.20)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
               <img src="img/bellevue-university-2.jpg.jpeg" alt="Bellevue University" style="height:68px;width:auto;max-width:90%;object-fit:contain;filter:grayscale(100%) brightness(2)">
             </a>
             <a href="https://www.krem.com/article/news/local/spokane-county/fairchild-airman-was-once-famous-musician-in-togo-africa/293-613136897" target="_blank" rel="noopener" title="La reconnaissance — KREM News"
                style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,0.06);border-radius:10px;padding:14px 8px;transition:background .25s;text-decoration:none"
-               onmouseover="this.style.background='rgba(168,118,46,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+               onmouseover="this.style.background='rgba(69,152,209,0.20)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
               <img src="img/KREM2.png" alt="KREM News" style="height:68px;width:auto;max-width:90%;object-fit:contain;filter:grayscale(100%) brightness(2)">
             </a>
             <a href="https://gnwbc.org/a-bridge-across-languages-how-one-airman-is-redefining-financial-literacy-for-french-speaking-immigrants/" target="_blank" rel="noopener" title="La validation — GNWBC / SBA"
                style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,0.06);border-radius:10px;padding:14px 8px;transition:background .25s;text-decoration:none"
-               onmouseover="this.style.background='rgba(168,118,46,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+               onmouseover="this.style.background='rgba(69,152,209,0.20)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
               <img src="img/GNWBC-Full-Color-Logo-4.26-1-1-1.webp" alt="GNWBC / SBA" style="height:68px;width:auto;max-width:90%;object-fit:contain;filter:grayscale(100%) brightness(2)">
             </a>
             <a href="https://en.wikipedia.org/wiki/Kofi_Douhadji" target="_blank" rel="noopener" title="L'établissement — Wikipedia"
                style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,0.06);border-radius:10px;padding:14px 8px;transition:background .25s;text-decoration:none"
-               onmouseover="this.style.background='rgba(168,118,46,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+               onmouseover="this.style.background='rgba(69,152,209,0.20)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
               <img src="img/2000px-Wikipedia-logo-v2-en.jpg.jpeg" alt="Wikipedia" style="height:68px;width:auto;max-width:90%;object-fit:contain;filter:grayscale(100%) brightness(2)">
             </a>
           </div>
@@ -298,36 +306,51 @@ footer .brand{color:#fff}
   <div class="wrap">
     <div class="sec-head rv">
       <span class="mono" data-fr="Choisir ton parcours" data-en="Choose your path">Choisir ton parcours</span>
-      <h2 data-fr="Deux façons de transformer tes finances." data-en="Two ways to transform your finances.">Deux façons de transformer tes finances.</h2>
+      <h2 data-fr="Trois étapes. Une fondation qui tient." data-en="Three steps. A foundation that holds.">Trois étapes. Une fondation qui tient.</h2>
+      <p data-fr="Tu n'as pas à tout faire d'un coup. Tu avances une étape à la fois, selon où tu es aujourd'hui." data-en="You do not have to do it all at once. You move one step at a time, based on where you are today.">Tu n'as pas à tout faire d'un coup. Tu avances une étape à la fois, selon où tu es aujourd'hui.</p>
     </div>
     <div class="offer-grid">
       <div class="card rv">
         <div class="card-top">
           <span class="num">01</span>
-          <h3 data-fr="L'Écosystème Communautaire" data-en="The Community Ecosystem">L'Écosystème Communautaire</h3>
-          <p data-fr="Rejoins Winner's Circle. Un écosystème communautaire avec des ressources à la demande et des rencontres lives hebdomadaires axées sur la maîtrise du système nord-américain. Décodes les règles financières, élimines les blocages psychologiques liés à l'argent, et optimises tes stratégies de gestion pour bâtir ton indépendance financière aux côtés d'une communauté déterminée et ambitieuse."
-            data-en="Join Winner's Circle. A community ecosystem with on-demand resources and weekly live meetings focused on mastering the North American system. Decode the financial rules, eliminate money mindset blocks, and optimize your management strategies to build your financial freedom alongside a driven and ambitious community.">
-            Rejoins Winner's Circle. Un écosystème communautaire avec des ressources à la demande et des rencontres lives hebdomadaires axées sur la maîtrise du système nord-américain. Décodes les règles financières, élimines les blocages psychologiques liés à l'argent, et optimises tes stratégies de gestion pour bâtir ton indépendance financière aux côtés d'une communauté déterminée et ambitieuse.
+          <h3 data-fr="Commence par le livre" data-en="Start with the book">Commence par le livre</h3>
+          <p data-fr="Le Manuel de l'Immigrant Millionaire te donne la base écrite, étape par étape : comprendre le système financier américain, organiser ton argent avec les 6 portions, et préparer ton premier investissement. Tu avances à ton rythme, avec les bonnes fondations dès le départ."
+            data-en="Le Manuel de l'Immigrant Millionaire gives you the written foundation, step by step: understand the American financial system, organize your money with the 6 portions, and prepare your first investment. You move at your own pace, with the right foundations from the start.">
+            Le Manuel de l'Immigrant Millionaire te donne la base écrite, étape par étape : comprendre le système financier américain, organiser ton argent avec les 6 portions, et préparer ton premier investissement. Tu avances à ton rythme, avec les bonnes fondations dès le départ.
           </p>
         </div>
         <div class="card-action">
-          <a href="#winners" data-fr="Découvrir la communauté →" data-en="Explore the community →">Découvrir la communauté →</a>
+          <a href="https://flyingwings.llc" target="_blank" rel="noopener" data-fr="Obtenir le Manuel →" data-en="Get the Manuel →">Obtenir le Manuel →</a>
         </div>
       </div>
       <div class="card featured rv" style="transition-delay:.1s">
         <div class="card-top">
           <span class="num">02</span>
-          <h3 data-fr="Coaching Privé 1:1" data-en="1:1 Private Coaching">Coaching Privé 1:1</h3>
-          <p data-fr="Un partenariat stratégique de haute proximité conçu pour une transformation personnelle permanente, propulsé par des outils avancés d'executive coaching. Pour éliminer définitivement la confusion financière et fixer un objectif SMART. Ensemble, on applique la discipline du commandement pour maîtriser les structures d'investissement étape par étape, aligner tes habitudes et accélérer tes actifs. Accès direct, exécution pure."
-            data-en="A high-proximity strategic partnership engineered for permanent personal transformation, powered by elite executive coaching frameworks. Permanently eliminate financial confusion and lock a clear SMART goal. Together, we deploy command-level discipline to master structural investment frameworks step-by-step, realign your habits, and accelerate your asset-building. Direct access, pure execution.">
-            Un partenariat stratégique de haute proximité conçu pour une transformation personnelle permanente, propulsé par des outils avancés d'executive coaching. Pour éliminer définitivement la confusion financière et fixer un objectif SMART. Ensemble, on applique la discipline du commandement pour maîtriser les structures d'investissement étape par étape, aligner tes habitudes et accélérer tes actifs. Accès direct, exécution pure.
+          <h3 data-fr="Coaching 101" data-en="Coaching 101">Coaching 101</h3>
+          <p data-fr="Deux séances individuelles et un mois de suivi pour passer de la théorie à la pratique : ton argent organisé portion par portion, ton fonds de paix du cœur en place, et tes premiers pas en bourse faits avec un plan clair, pas au hasard. 2 000 $."
+            data-en="Two individual sessions and one month of follow-up to move from theory to practice: your money organized portion by portion, your peace fund in place, and your first steps in the stock market taken with a clear plan, not by chance. $2,000.">
+            Deux séances individuelles et un mois de suivi pour passer de la théorie à la pratique : ton argent organisé portion par portion, ton fonds de paix du cœur en place, et tes premiers pas en bourse faits avec un plan clair, pas au hasard. 2 000 $.
           </p>
         </div>
         <div class="card-action">
-          <a href="https://calendly.com/flying-wings/coaching-prive-1-1?month=2026-06" data-fr="Sécuriser mon accompagnement →" data-en="Secure my coaching program →">Sécuriser mon accompagnement →</a>
+          <a href="https://calendly.com/flying-wings/coaching-prive-1-1" target="_blank" rel="noopener" data-fr="Réserver Coaching 101 →" data-en="Book Coaching 101 →">Réserver Coaching 101 →</a>
+        </div>
+      </div>
+      <div class="card rv" style="transition-delay:.2s">
+        <div class="card-top">
+          <span class="num">03</span>
+          <h3 data-fr="Programme 360°" data-en="Program 360°">Programme 360°</h3>
+          <p data-fr="Six mois d'accompagnement individuel, sur entretien, pour les professionnels francophones aux États-Unis qui veulent de la clarté sur trois fronts : leur parcours de carrière, leur chemin vers la liberté financière, et leur direction de vie. 12 000 $."
+            data-en="Six months of individual coaching, by interview, for French-speaking professionals in the United States who want clarity on three fronts: their career path, their path to financial freedom, and their life direction. $12,000.">
+            Six mois d'accompagnement individuel, sur entretien, pour les professionnels francophones aux États-Unis qui veulent de la clarté sur trois fronts : leur parcours de carrière, leur chemin vers la liberté financière, et leur direction de vie. 12 000 $.
+          </p>
+        </div>
+        <div class="card-action">
+          <a href="https://calendly.com/flying-wings/consultation" target="_blank" rel="noopener" data-fr="Demander un entretien →" data-en="Request an interview →">Demander un entretien →</a>
         </div>
       </div>
     </div>
+    <p style="margin-top:28px;color:#848b8e;font-size:.92rem" data-fr="Kofi anime aussi Winner's Circle, sa communauté privée francophone. L'admission se fait après une courte conversation, jamais par inscription publique." data-en="Kofi also leads Winner's Circle, his private French-speaking community. Admission follows a short conversation, never a public signup.">Kofi anime aussi Winner's Circle, sa communauté privée francophone. L'admission se fait après une courte conversation, jamais par inscription publique.</p>
   </div>
 </section>
 
@@ -337,14 +360,14 @@ footer .brand{color:#fff}
   <div class="wrap book-inner rv">
     <img src="img/flying wings.PNG" alt="" class="book-mark" aria-hidden="true">
     <span class="mono" style="color:var(--gold);display:block;margin-bottom:20px" data-fr="Passe à l'action" data-en="Get started">Passe à l'action</span>
-    <h2 data-fr="Réservons <em>ta séance d’accompagnement.</em>" data-en="Let's book <em> your coaching session.</em>">Réservons ta <em> séance d’accompagnement.</em></h2>
-    <p data-fr="Tu as l'ambition, tu as les revenus. Il ne te manque que la clarté structurelle et la compréhension du système. Sécurise ta session privée pour passer à l’action - sans perdre de temps."
-      data-en="You have the ambition, and you have the income. The only things missing are structural clarity and a solid understanding of the system. Secure your private session and take action - without wasting time.">
-      Tu as l'ambition, tu as les revenus. Il ne te manque que la clarté structurelle et la compréhension du système. Sécurise ta session privée pour passer à l’action — sans perdre de temps.
+    <h2 data-fr="Parlons de <em>ta prochaine étape.</em>" data-en="Let's talk about <em>your next step.</em>">Parlons de <em>ta prochaine étape.</em></h2>
+    <p data-fr="Tu sais où tu veux arriver. Un appel découverte suffit pour voir, honnêtement, quelle étape te convient maintenant : le livre, Coaching 101, ou le Programme 360°. Sans pression. Si ce n'est pas le bon moment, nous te le dirons."
+      data-en="You know where you want to land. One discovery call is enough to see, honestly, which step fits you now: the book, Coaching 101, or Program 360°. No pressure. If the timing is not right, we will tell you.">
+      Tu sais où tu veux arriver. Un appel découverte suffit pour voir, honnêtement, quelle étape te convient maintenant : le livre, Coaching 101, ou le Programme 360°. Sans pression. Si ce n'est pas le bon moment, nous te le dirons.
     </p>
-    <a href="https://calendly.com/flying-wings/coaching-prive-1-1?month=2026-06" target="_blank" rel="noopener" id="bookBtn" class="btn"
-       data-fr="Inscris-toi au programme" data-en="Register for the program">
-      Inscris-toi au programme <span class="arr">→</span>
+    <a href="https://calendly.com/flying-wings/consultation" target="_blank" rel="noopener" id="bookBtn" class="btn"
+       data-fr="Réserve ton appel découverte" data-en="Book your discovery call">
+      Réserve ton appel découverte <span class="arr">→</span>
     </a>
   </div>
 </section>
@@ -352,52 +375,29 @@ footer .brand{color:#fff}
 <div style="background:var(--bg2);padding:32px 28px;text-align:center;border-top:1px solid var(--line)">
   <div class="wrap">
     <p style="font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.5rem);font-style:italic;color:var(--gold);font-weight:500;max-width:40ch;margin:0 auto;line-height:1.5">
-      « Celui qui court avec les vainqueurs augmente leur nombre. »
+      « On ne mange pas la graine de semence. On la plante. »
     </p>
   </div>
 </div>
-<section id="winners">
-  <div class="wrap winners-inner rv">
-    <img src="img/winners circle.PNG" alt="Winner's Circle" class="wc-logo-img">
-    <div class="wc-content">
-      <h2 class="wc-head" data-fr="Rejoins Winner's Circle." data-en="Join Winner's Circle.">Rejoins Winner's Circle.</h2>
-      <ul class="wc-lines">
-        <li data-fr="La communauté exclusive que j'aurais voulu avoir 10 ans plus tôt, axée sur la mise en pratique réelle."
-          data-en="The exclusive community I wish I had 10 years ago, focused on real-world execution.">
-          La communauté exclusive que j'aurais voulu avoir 10 ans plus tôt, axée sur la mise en pratique réelle.
-        </li>
-        <li data-fr="Outils et ressources pragmatiques, enseignements et stratégies de groupe hebdomadaires."
-          data-en="Pragmatic tools and resources, weekly group lessons and strategies.">
-          Outils et ressources pragmatiques, enseignements et stratégies de groupe hebdomadaires.
-        </li>
-        <li data-fr="Progresse entouré d'investisseurs déterminés à bâtir leur liberté financière."
-          data-en="Progress surrounded by investors determined to build their financial freedom.">
-          Progresse entouré d'investisseurs déterminés à bâtir leur liberté financière.
-        </li>
-      </ul>
-      <a href="https://winners-circle-community.circle.so/checkout/subscription" target="_blank" rel="noopener" class="btn"
-        data-fr="Rejoindre Winner's Circle" data-en="Join Winner's Circle">
-        Rejoindre Winner's Circle <span class="arr">→</span>
-      </a>
-    </div>
-  </div>
-</section>
+
 
 <footer>
   <div class="wrap foot-grid">
     <a href="#main" class="brand">Kofi<span>.</span>Douhadji</a>
     <div class="foot-links">
       <a href="https://www.tiktok.com/@kofi.douhadji" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.facebook.com/kofidouhadji" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.linkedin.com/in/kofi-douhadji" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:contact@flyingwings.llc">contact@flyingwings.llc</a>
+      <a href="https://www.facebook.com/kofidouhadji.officiel" target="_blank" rel="noopener">Facebook</a>
       <a href="#about" data-fr="Parcours" data-en="About">Parcours</a>
       <a href="#book" data-fr="Réserver" data-en="Book">Réserver</a>
     </div>
     <div class="copy">© <span id="yr"></span> Kofi Douhadji</div>
     <div class="disclaimer-box">
       <p class="disclaimer-text"
-        data-fr="Avis de non-responsabilité : Le contenu de ce site web est fourni uniquement à des fins éducatives et d'information générale. Les services proposés par Flying Wings constituent un accompagnement et un coaching en matière de littératie financière et de développement des habitudes financières ; ils ne constituent en aucun cas des conseils financiers personnalisés, des recommandations d'investissement, ou des services de planification fiscale ou juridique personnalisés. Consultez toujours un professionnel qualifié avant de prendre des décisions financières importantes."
-        data-en="Disclaimer: The content provided on this website is for educational and general informational purposes only. Services offered by Flying Wings consist of financial literacy coaching and money habit coaching; they do not constitute personalized investment advice, customized financial planning, or tax/legal recommendations. Always consult with a licensed professional before making significant financial decisions.">
-        Avis de non-responsabilité : Le contenu de ce site web est fourni uniquement à des fins éducatives et d'information générale. Les services proposés par Flying Wings constituent un accompagnement et un coaching en matière de littératie financière et de développement des habitudes financières ; ils ne constituent en aucun cas des conseils financiers personnalisés, des recommandations d'investissement, ou des services de planification fiscale ou juridique personnalisés. Consultez toujours un professionnel qualifié avant de prendre des décisions financières importantes.
+        data-fr="Avis de non-responsabilité : Le contenu de ce site web est fourni uniquement à des fins éducatives et d'information générale. Les services proposés par Flying Wings LLC constituent un accompagnement et un coaching en matière de littératie financière et de développement des habitudes financières ; ils ne constituent en aucun cas des conseils financiers personnalisés, des recommandations d'investissement, ou des services de planification fiscale ou juridique personnalisés. Consultez toujours un professionnel qualifié avant de prendre des décisions financières importantes."
+        data-en="Disclaimer: The content provided on this website is for educational and general informational purposes only. Services offered by Flying Wings LLC consist of financial literacy coaching and money habit coaching; they do not constitute personalized investment advice, customized financial planning, or tax/legal recommendations. Always consult with a licensed professional before making significant financial decisions.">
+        Avis de non-responsabilité : Le contenu de ce site web est fourni uniquement à des fins éducatives et d'information générale. Les services proposés par Flying Wings LLC constituent un accompagnement et un coaching en matière de littératie financière et de développement des habitudes financières ; ils ne constituent en aucun cas des conseils financiers personnalisés, des recommandations d'investissement, ou des services de planification fiscale ou juridique personnalisés. Consultez toujours un professionnel qualifié avant de prendre des décisions financières importantes.
       </p>
     </div>
   </div>
